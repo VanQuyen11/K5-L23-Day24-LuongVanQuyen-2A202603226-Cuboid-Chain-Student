@@ -1,37 +1,23 @@
-# Báo cáo tạm — Phạm Anh Tuấn
+# Báo cáo phần việc — Phạm Anh Tuấn
 
-Mã sinh viên: 2A202603232
-
+Mã sinh viên: 2A202603232  
 Ngày: 11/12/2026
 
-## Phần việc của tôi
+Mình làm phần L4 (job 99), gồm 6 frame từ `s04f00` đến `s04f05`. Phần này đông đối tượng nhất trong 4 job, lúc đầu có 127 hộp gồm cả xe con và rất nhiều người đi bộ đứng thành nhóm bên lề trái.
 
-Tôi phụ trách job 99 với 6 frame từ `s04f00` đến `s04f05`. Tôi đã kiểm tra xong phần được giao.
+Lúc đầu xem qua ảnh thì tưởng ổn nhưng đến lúc kiểm tra kỹ từng hộp theo LiDAR và BEV thì phần của mình cũng phải sửa khá nhiều:
+- Có 2 cặp hộp xe con bị trùng nhau trên cùng một xe: ở `s04f03` là `245072` và `245116` (lệch nhau 1,5 m), ở `s04f05` là `245097` và `245104` (lệch nhau 1,45 m, trong đó `245104` bị xoay xéo góc). Mình xóa `245116` và `245104`.
+- Ở `s04f04`, xe con `245111` chạy cùng làn với `245086` ở `s04f03` nhưng hướng bị lật ngược 180 độ (`-1,61` thay vì `+1,53`), nên mình đảo lại cho đúng chiều chạy.
+- Khoảng hơn bốn chục hộp bị hổng đáy hoặc hụt chiều cao, nặng nhất là `245022` ở `s04f05` (hổng ~0,87 m dù xe nằm ngay gần ego), `245027` ở `s04f00` (~0,75 m), `245110` ở `s04f02` (~0,64 m), `245098` ở `s04f03` (~0,60 m), `245114` ở `s04f05` (~0,56 m). Ngoài ra mấy hộp người đi bộ như `245084` (`s04f02`) hay `245109` (`s04f05`) bị để chiều cao có 0,85–0,88 m, thấp hơn người thật nên mình chỉnh lại chiều cao và hạ đáy xuống mặt vỉa hè.
 
-Nhóm dùng TransFusion-L, VoxelNeXt và SAM3 để tạo nhãn trước rồi đưa lên CVAT cho các thành viên kiểm tra. Các lớp cần phân biệt gồm Car, Truck, Bus, Cyclist và Pedestrian.
+| Frame | Trước sửa | Đã xóa | Đã chỉnh | Sau sửa |
+| --- | ---: | ---: | ---: | ---: |
+| s04f00 | 17 | 0 | 7 | 17 |
+| s04f01 | 24 | 0 | 10 | 24 |
+| s04f02 | 24 | 0 | 8 | 24 |
+| s04f03 | 25 | 1 | 9 | 24 |
+| s04f04 | 19 | 0 | 6 | 19 |
+| s04f05 | 18 | 1 | 5 | 17 |
+| Tổng | 127 | 2 | 45 | 125 |
 
-## Kết quả ban đầu
-
-Phần của tôi có 127 cuboid ở bản nhãn ban đầu, nhiều nhất trong bốn phần của nhóm. Mỗi frame có từ 17 đến 25 cuboid, kèm ảnh từ 7 camera.
-
-| Frame trong job | Mã frame | Cuboid tại mốc upload |
-| --- | --- | ---: |
-| 0 | s04f00 | 17 |
-| 1 | s04f01 | 24 |
-| 2 | s04f02 | 24 |
-| 3 | s04f03 | 25 |
-| 4 | s04f04 | 19 |
-| 5 | s04f05 | 18 |
-| Tổng | 6 frame | 127 |
-
-Đây là số liệu trước khi kiểm tra. Tôi sẽ cập nhật số lượng sau chỉnh sửa khi bổ sung bản nhãn vào báo cáo.
-
-## Những điểm cần lưu ý
-
-Báo cáo tự động ghi 45 cảnh báo, gồm 30 về liên kết giữa các frame, 11 về tầm nhìn hạn chế và 4 về phạm vi. Với số lượng đối tượng này, tôi chú ý nguy cơ nhãn trùng và các đối tượng bị che khuất. Giữa frame 3 và 4 có khoảng cách 1,499 giây; hệ thống đã tách hai đoạn để tránh nội suy qua chỗ ngắt.
-
-Các cảnh báo trên là gợi ý từ mô hình, có thể có cả đối tượng không được đưa lên CVAT, nên chưa thể xem là số lỗi thực tế. Khi đối chiếu nhãn, cần xem cả điểm LiDAR và ảnh camera, nhất là những trường hợp chưa rõ lớp hoặc hướng của đối tượng.
-
-## Phần còn lại
-
-Tôi đã kiểm tra xong 6 frame. Phần báo cáo còn cần bổ sung bản nhãn sau kiểm tra và nhật ký chỉnh sửa để ghi rõ đối tượng nào đã thay đổi. Kết quả QC5 và so sánh với gold sẽ được cập nhật sau khi nhóm có số liệu.
+Sau khi cập nhật lên CVAT và đọc lại, phần của mình còn 125 hộp (98 Car và 27 Pedestrian). Chạy kiểm tra tự động không còn lỗi đáy hay kích thước, chỉ còn 3 hộp nằm sát biên khoảng cách (`245098`, `245100`, `245076`) giữ nguyên để chờ đối chiếu thêm nếu có tập gold.
