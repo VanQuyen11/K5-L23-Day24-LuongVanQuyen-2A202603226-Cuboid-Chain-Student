@@ -10,7 +10,7 @@ Lúc đầu xem qua ảnh thì tưởng ổn nhưng đến lúc kiểm tra kỹ 
 - Ở `s04f04`, xe con `245111` chạy cùng làn với `245086` ở `s04f03` nhưng hướng bị lật ngược 180 độ (`-1,61` thay vì `+1,53`), nên mình đảo lại cho đúng chiều chạy.
 - Khoảng hơn bốn chục hộp bị hổng đáy hoặc hụt chiều cao, nặng nhất là `245022` ở `s04f05` (hổng ~0,87 m dù xe nằm ngay gần ego), `245027` ở `s04f00` (~0,75 m), `245110` ở `s04f02` (~0,64 m), `245098` ở `s04f03` (~0,60 m), `245114` ở `s04f05` (~0,56 m). Ngoài ra mấy hộp người đi bộ như `245084` (`s04f02`) hay `245109` (`s04f05`) bị để chiều cao có 0,85–0,88 m, thấp hơn người thật nên mình chỉnh lại chiều cao và hạ đáy xuống mặt vỉa hè.
 
-| Frame | Trước sửa | Đã xóa | Đã chỉnh | Sau sửa |
+| Frame | r0 | Xóa | ID đổi từ r0 | Sau sửa |
 | --- | ---: | ---: | ---: | ---: |
 | s04f00 | 17 | 0 | 7 | 17 |
 | s04f01 | 24 | 0 | 10 | 24 |
@@ -20,4 +20,6 @@ Lúc đầu xem qua ảnh thì tưởng ổn nhưng đến lúc kiểm tra kỹ 
 | s04f05 | 18 | 1 | 5 | 17 |
 | Tổng | 127 | 2 | 45 | 125 |
 
-Sau khi cập nhật lên CVAT và đọc lại, phần của mình còn 125 hộp (98 Car và 27 Pedestrian). Chạy kiểm tra tự động không còn lỗi đáy hay kích thước, chỉ còn 3 hộp nằm sát biên khoảng cách (`245098`, `245100`, `245076`) giữ nguyên để chờ đối chiếu thêm nếu có tập gold.
+Bảng mới so trực tiếp r0 với r2 K2, tính mỗi ID thay đổi một lần qua cả hai đợt. Riêng đợt toàn bộ có 45 cập nhật; không trộn số này với tổng ID đổi từ r0.
+
+Kiểm tự động mới trên Data-VF dùng ngưỡng đáy 0,15 m: còn 10 cờ đáy và 3 cờ biên. Cần kiểm lại các cờ, không kết luận hết lỗi từ số cờ cũ ở ngưỡng 0,30 m. Công cụ chưa kiểm hướng xe. Các mô tả thao tác phía trên thuộc lịch sử được người dùng xác nhận, không phải kiểm trực quan mới trong lần rà soát hồ sơ.

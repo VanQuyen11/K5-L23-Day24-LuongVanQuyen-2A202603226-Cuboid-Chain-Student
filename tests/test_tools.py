@@ -2,6 +2,7 @@
 
 import csv
 import json
+import importlib.util
 import math
 import os
 from pathlib import Path
@@ -78,6 +79,20 @@ class ToolTest(unittest.TestCase):
         self.assertIn("s01f00,2,E3,R_SIZE", out)
         self.assertNotIn(",3,", out)
 
+    def test_submission_ground_rule_matches_cr01(self):
+        spec = importlib.util.spec_from_file_location("submission_checks", ROOT / "ket-qua" / "checks.py")
+        checks = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(checks)
+        class FlatGround:
+            def ground_z(self, box):
+                return 0.0
+        for bottom, flagged in ((0.10, False), (0.20, True), (-0.20, True)):
+            result = checks.rule_ground({"z": bottom + 0.5, "h": 1.0}, FlatGround())
+            self.assertEqual(bool(result), flagged)
+            if flagged:
+                self.assertEqual(result[0][0], "E2")
+                self.assertIn("tol=0.150", result[0][1])
+
     def test_eval_uses_prefix_snapshots(self):
         out = run(SCRIPTS / "script_eval.py", SCRIPTS / "checks_starter.py", self.audit,
                   "--snapshots", self.snaps, "--data-vf", self.tmp / "vf", "--round", "1",
@@ -86,6 +101,30 @@ class ToolTest(unittest.TestCase):
         self.assertEqual(res["recall"], 1.0)
         self.assertEqual(res["audit_ngoai_mau"], {"E5": 1})
         self.assertEqual(sorted(res["snapshot_da_chay"]), ["r1_L1_K1.csv", "r1_L1_T.csv"])
+
+    def test_eval_accepts_named_rounds_passes_and_evidence_pairs(self):
+        audit = self.tmp / "named-audit.csv"
+        with self.audit.open(newline="", encoding="utf-8") as handle:
+            reader = csv.DictReader(handle)
+            fields = reader.fieldnames
+            rows = list(reader)
+        for row in rows:
+            row["round"] = "r1"
+            row["luot"] = {"2": "K1", "3": "K2"}[row["luot"]]
+        with audit.open("w", newline="", encoding="utf-8") as handle:
+            writer = csv.DictWriter(handle, fields)
+            writer.writeheader()
+            writer.writerows(rows)
+        checks = ROOT / "ket-qua" / "checks.py"
+        args = ("--snapshots", self.snaps, "--data-vf", self.tmp / "vf", "--round", "1")
+        numeric = json.loads(run(SCRIPTS / "script_eval.py", checks, self.audit, *args).stdout)
+        named = json.loads(run(SCRIPTS / "script_eval.py", checks, audit, *args).stdout)
+        self.assertEqual(named, numeric)
+        self.assertEqual((named["audit_so_duoc"], named["khop"], named["co"]), (2, 2, 3))
+        self.assertEqual(named["recall"], 1.0)
+        self.assertEqual(named["precision_toi_thieu"], 0.667)
+        self.assertEqual(named["audit_ngoai_mau"], {"E5": 1})
+        self.assertEqual(named["snapshot_da_chay"], ["r1_L1_K1.csv", "r1_L1_T.csv"])
 
     def test_eval_counts_flags_on_snapshots_without_audit(self):
         audit = self.tmp / "one-row.csv"

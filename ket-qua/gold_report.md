@@ -1,5 +1,15 @@
 # Đối chiếu gold
 
-Nhóm chưa cung cấp bảng kết quả gold của coach. Vì vậy, báo cáo chưa có precision, recall, F1, sai số đáy hoặc sai số kích thước so với gold.
+Chưa có bảng số liệu gold của coach trong repo. Xác nhận của người dùng về lịch sử kiểm/sửa không cung cấp các số TP/FP/FN hoặc sai số hình học; không dùng tự kiểm LiDAR thay kết quả gold độc lập.
 
-Lượt QC lại dùng LiDAR, camera và các luật kiểm tra để tìm vấn đề trên nhãn hiện tại. Kết quả này không được dùng thay cho điểm gold. Khi nhận bảng của coach, nhóm sẽ bổ sung số liệu theo từng lớp và ghi đúng mã băm bộ snapshot được chấm.
+| Lớp | Số hộp Gold | TP | FP | FN | Precision | Recall | F1 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Car | Chưa có | — | — | — | — | — | — |
+| Truck | Chưa có | — | — | — | — | — | — |
+| Bus | Chưa có | — | — | — | — | — | — |
+| Pedestrian | Chưa có | — | — | — | — | — | — |
+| Cyclist | Chưa có | — | — | — | — | — | — |
+
+Cần coach cung cấp: số hộp Gold và TP/FP/FN từng lớp, số cặp ghép, số ca lệch hướng >90°, sai số đáy trung bình, sai số kích thước trung bình và danh sách frame bẫy. Ghép đúng lớp với BEV-IoU ≥0,50 theo rubric; F1 có trọng số theo số hộp Gold mỗi lớp. Sai số kích thước mỗi cặp lấy sai số tương đối lớn nhất của ba chiều rồi mới tính trung bình.
+
+Dùng chính bốn `r2_L<n>_K2.csv` đã khóa SHA-256 trong `decision.md` để so gold và QC. Nếu nhãn thay đổi, cập nhật mốc và các kết quả liên quan. Chỉ ghi bảng số liệu được coach cung cấp vào báo cáo; không đưa dữ liệu gold gốc lên fork. Chưa tính điểm gold khi bảng còn trống.

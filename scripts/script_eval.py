@@ -33,7 +33,7 @@ def assigned_parts(schedule, snapshots, round_number):
     return parts
 
 
-PASS_SNAPSHOT = {"2": "T", "3": "K1"}
+PASS_SNAPSHOT = {"2": "T", "3": "K1", "K1": "T", "K2": "K1"}
 
 
 def load_checks(path):
@@ -53,7 +53,10 @@ def run_rules(checks, snapshot, data_vf):
         ctx = checks.Context(checks.load_points(data_vf, frame), rows)
         for box in rows:
             for label, rule in rules:
-                for code in rule(box, ctx):
+                for result in rule(box, ctx):
+                    code = result[0] if isinstance(result, (tuple, list)) and len(result) == 2 else result
+                    if not isinstance(code, str) or not code.strip():
+                        raise ValueError(f"Invalid error code from {label}: {result!r}")
                     flags[(frame, box["id"], code)].add(label)
     ids = {(box["frame"], box["id"]) for rows in boxes.values() for box in rows}
     return flags, ids
@@ -80,16 +83,18 @@ def main():
             reader = csv.DictReader(handle)
             if not {"round", "lat", "frame", "box_id", "luot", "ma_loi"} <= set(reader.fieldnames or ()):
                 raise ValueError("Nhật ký thiếu round, lat, frame, box_id, luot hoặc ma_loi")
-            audit = [r for r in reader if r["round"] == args.round and r["ma_loi"]]
+            audit = [r for r in reader
+                     if r["round"].strip().lower() in (args.round, f"r{args.round}") and r["ma_loi"]]
         names = [f"r{args.round}_{part}_{stage}.csv"
                  for part in assigned_parts(args.schedule, args.snapshots, args.round)
-                 for stage in PASS_SNAPSHOT.values()]
+                 for stage in ("T", "K1")]
         cache = {name: run_rules(checks, args.snapshots / name, args.data_vf) for name in names}
         observed, outside = set(), Counter()
         for row in audit:
-            if row["luot"] not in PASS_SNAPSHOT:
-                raise ValueError(f"luot phải là 2 hoặc 3: {row}")
-            name = f"r{args.round}_{row['lat']}_{PASS_SNAPSHOT[row['luot']]}.csv"
+            stage = row["luot"].strip().upper()
+            if stage not in PASS_SNAPSHOT:
+                raise ValueError(f"luot must be 2, 3, K1 or K2: {row}")
+            name = f"r{args.round}_{row['lat']}_{PASS_SNAPSHOT[stage]}.csv"
             if name not in cache:
                 raise ValueError(f"Phần việc hoặc lượt trong nhật ký nằm ngoài lịch đo: {name}")
             key = (name, row["frame"], row["box_id"].strip(), row["ma_loi"])

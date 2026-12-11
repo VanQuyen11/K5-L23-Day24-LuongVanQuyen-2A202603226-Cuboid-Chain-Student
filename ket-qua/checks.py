@@ -178,8 +178,8 @@ def rule_ground(box, ctx):
         return []
     bottom = box["z"] - box["h"] / 2.0
     delta = bottom - ground
-    if abs(delta) > 0.30:
-        return [("E2", f"candidate bottom={bottom:.3f} ground={ground:.3f} delta={delta:.3f} tol=0.300")]
+    if abs(delta) > 0.15:
+        return [("E2", f"candidate bottom={bottom:.3f} ground={ground:.3f} delta={delta:.3f} tol=0.150")]
     return []
 
 

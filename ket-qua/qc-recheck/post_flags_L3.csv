@@ -1,0 +1,5 @@
+frame,box_id,ma_loi,luat,evidence
+s03f00,244978,E2,R_GROUND,candidate bottom=-1.466 ground=-1.631 delta=0.166 tol=0.150
+s03f05,244970,E2,R_GROUND,candidate bottom=-1.424 ground=-1.680 delta=0.256 tol=0.150
+s03f05,244991,E2,R_GROUND,candidate bottom=-1.435 ground=-1.604 delta=0.169 tol=0.150
+s03f05,244992,UNCERTAIN_SCOPE,R_BOUNDARY,candidate range=38.19 limit=40.0 margin=2.0 group=Vulnerable_road_user

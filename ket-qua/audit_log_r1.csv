@@ -1,13 +1,13 @@
-round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu
-r1,L2,s02f01,244876,Bus,Hoang,Linh,K1,E2,chinh,chua,pre_label,Ha day hop theo nen LiDAR
-r1,L2,s02f02,244877,Bus,Hoang,Linh,K1,E2,chinh,chua,pre_label,Ha day hop theo nen LiDAR
-r1,L2,s02f03,244878,Bus,Hoang,Linh,K1,E2,chinh,chua,pre_label,Ha day hop theo nen LiDAR
-r1,L2,s02f05,244879,Bus,Hoang,Linh,K1,E1,chinh,chua,pre_label,Xoay tam huong bus +pi/2
-r1,L3,s03f00,244923,Car,Linh,Tuan,K1,E2,chinh,chua,pre_label,Ha day hop theo nen LiDAR
-r1,L3,s03f01,244924,Car,Linh,Tuan,K1,E2,chinh,chua,pre_label,Ha day hop theo nen LiDAR
-r1,L3,s03f02,244925,Car,Linh,Tuan,K1,E2,chinh,chua,pre_label,Ha day hop theo nen LiDAR
-r1,L3,s03f03,244926,Car,Linh,Tuan,K1,E2,chinh,chua,pre_label,Ha day hop theo nen LiDAR
-r1,L3,s03f04,244927,Car,Linh,Tuan,K1,E2,chinh,chua,pre_label,Ha day hop theo nen LiDAR
-r1,L3,s03f00,244943,Car,Linh,Tuan,K1,E2,chinh,chua,pre_label,Ha day hop theo nen LiDAR
-r1,L3,s03f02,244945,Car,Linh,Tuan,K1,E2,chinh,chua,pre_label,Ha day hop theo nen LiDAR
-r1,L3,s03f05,244969,Car,Linh,Tuan,K1,E2,chinh,chua,pre_label,Ha day hop theo nen LiDAR
+round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu,xac_nhan_lich_su,co_bi_script_co,snapshot_do_script,bang_chung
+1,L2,s02f01,244876,Bus,Hoàng,Linh,2,E2,chinh,khong,PL,Ha day hop theo nen LiDAR,nguoi_dung_xac_nhan_trong_phien_ra_soat,co,r1_L2_T.csv,qc-recheck/repair_changes.csv; frame=s02f01; id=244876
+1,L2,s02f02,244877,Bus,Hoàng,Linh,2,E2,chinh,khong,PL,Ha day hop theo nen LiDAR,nguoi_dung_xac_nhan_trong_phien_ra_soat,co,r1_L2_T.csv,qc-recheck/repair_changes.csv; frame=s02f02; id=244877
+1,L2,s02f03,244878,Bus,Hoàng,Linh,2,E2,chinh,khong,PL,Ha day hop theo nen LiDAR,nguoi_dung_xac_nhan_trong_phien_ra_soat,co,r1_L2_T.csv,qc-recheck/repair_changes.csv; frame=s02f03; id=244878
+1,L2,s02f05,244879,Bus,Hoàng,Linh,2,E1,chinh,khong,PL,Xoay tam huong bus +pi/2,nguoi_dung_xac_nhan_trong_phien_ra_soat,khong,r1_L2_T.csv,qc-recheck/repair_changes.csv; frame=s02f05; id=244879
+1,L3,s03f00,244923,Car,Linh,Tuấn,2,E2,chinh,khong,PL,Ha day hop theo nen LiDAR,nguoi_dung_xac_nhan_trong_phien_ra_soat,co,r1_L3_T.csv,qc-recheck/repair_changes.csv; frame=s03f00; id=244923
+1,L3,s03f01,244924,Car,Linh,Tuấn,2,E2,chinh,khong,PL,Ha day hop theo nen LiDAR,nguoi_dung_xac_nhan_trong_phien_ra_soat,co,r1_L3_T.csv,qc-recheck/repair_changes.csv; frame=s03f01; id=244924
+1,L3,s03f02,244925,Car,Linh,Tuấn,2,E2,chinh,khong,PL,Ha day hop theo nen LiDAR,nguoi_dung_xac_nhan_trong_phien_ra_soat,co,r1_L3_T.csv,qc-recheck/repair_changes.csv; frame=s03f02; id=244925
+1,L3,s03f03,244926,Car,Linh,Tuấn,2,E2,chinh,khong,PL,Ha day hop theo nen LiDAR,nguoi_dung_xac_nhan_trong_phien_ra_soat,co,r1_L3_T.csv,qc-recheck/repair_changes.csv; frame=s03f03; id=244926
+1,L3,s03f04,244927,Car,Linh,Tuấn,2,E2,chinh,khong,PL,Ha day hop theo nen LiDAR,nguoi_dung_xac_nhan_trong_phien_ra_soat,co,r1_L3_T.csv,qc-recheck/repair_changes.csv; frame=s03f04; id=244927
+1,L3,s03f00,244943,Car,Linh,Tuấn,2,E2,chinh,khong,PL,Ha day hop theo nen LiDAR,nguoi_dung_xac_nhan_trong_phien_ra_soat,co,r1_L3_T.csv,qc-recheck/repair_changes.csv; frame=s03f00; id=244943
+1,L3,s03f02,244945,Car,Linh,Tuấn,2,E2,chinh,khong,PL,Ha day hop theo nen LiDAR,nguoi_dung_xac_nhan_trong_phien_ra_soat,co,r1_L3_T.csv,qc-recheck/repair_changes.csv; frame=s03f02; id=244945
+1,L3,s03f05,244969,Car,Linh,Tuấn,2,E2,chinh,khong,PL,Ha day hop theo nen LiDAR,nguoi_dung_xac_nhan_trong_phien_ra_soat,co,r1_L3_T.csv,qc-recheck/repair_changes.csv; frame=s03f05; id=244969

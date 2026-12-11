@@ -10,7 +10,7 @@ Lúc kiểm tra kỹ từng frame thì phần của mình nổi lên hai vấn �
 - Sang `s02f04` và `s02f05`, vẫn chiếc xe buýt đó đi tới gần xe mình (`244904` và `244879`). Hộp `244879` lúc đầu bị xoay ngang 90 độ, sau đó có lúc chỉnh tạm về `+pi/2`, nhưng soi lại camera `cam09` và đối chiếu với các frame trước (`244875`–`244878`) thì xe buýt này đang chạy ngược chiều hướng về phía mình, đầu xe quay về `-pi/2`. Hộp `244904` ở `s02f04` cũng bị ngược đầu y như vậy, lại còn bị thu nhỏ về kích thước mẫu `11,2 x 2,55 x 2,7` m. Mình đã quay lại cả `244904` và `244879` về `-pi/2` và chỉnh lại kích thước `244904` cho khớp thân xe buýt.
 - Ngoài ra còn một số hộp xe con như `244899` (`s02f02`), `244917` (`s02f03`), `244882` (`s02f04`), `244902` (`s02f00`) bị hổng đáy hoặc để chiều cao mặc định 1,26 m hơi thấp so với nóc xe trên LiDAR, mình chỉnh lại hết trong đợt này.
 
-| Frame | Trước sửa | Đã xóa | Đã chỉnh | Sau sửa |
+| Frame | r0 | Xóa | ID đổi từ r0 | Sau sửa |
 | --- | ---: | ---: | ---: | ---: |
 | s02f00 | 9 | 0 | 4 | 9 |
 | s02f01 | 7 | 0 | 1 | 7 |
@@ -20,4 +20,6 @@ Lúc kiểm tra kỹ từng frame thì phần của mình nổi lên hai vấn �
 | s02f05 | 14 | 0 | 5 | 14 |
 | Tổng | 61 | 0 | 26 | 61 |
 
-Số lượng hộp sau sửa vẫn là 61 hộp. Chạy kiểm tra lại thì hết lỗi đáy và hướng; chỉ còn 4 xe ở xa sát ngưỡng 48,6–49,5 m (`244914`, `244910`, `244915`, `244901`) nằm trong vùng ranh giới 50 m nên giữ nguyên.
+Bảng mới so trực tiếp r0 với r2 K2, tính mỗi ID thay đổi một lần qua cả hai đợt. Riêng đợt toàn bộ có 23 cập nhật; không trộn số này với tổng ID đổi từ r0.
+
+Kiểm tự động mới trên Data-VF dùng ngưỡng đáy 0,15 m: còn 7 cờ đáy và 4 cờ biên. Cần kiểm lại các cờ, không kết luận hết lỗi từ số cờ cũ ở ngưỡng 0,30 m. Công cụ chưa kiểm hướng xe. Các mô tả thao tác phía trên thuộc lịch sử được người dùng xác nhận, không phải kiểm trực quan mới trong lần rà soát hồ sơ.

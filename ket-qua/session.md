@@ -24,3 +24,11 @@ Danh sách mẫu được khóa trước khi đọc kết quả kiểm. Chưa c�
 `snapshots/r0_L*.csv` là nhãn sau lần upload mô hình, khôi phục từ bản đọc lại đã lưu. `snapshots/current_L*.csv` là nhãn đọc từ CVAT khi bắt đầu lượt kiểm lại. Mã băm và kết quả so sánh nằm trong `qc-recheck/manifest.json`.
 
 Không tạo lại các snapshot T/K1/K2 trong quá khứ từ một bản nhãn duy nhất. Hồ sơ của lượt kiểm lại ghi người kiểm là `Codex-QC`, không gán lượt này cho một thành viên.
+
+## Xác nhận và giới hạn truy vết
+
+Trong phiên rà soát, người dùng xác nhận “đã xác minh hết rồi” đối với các lượt kiểm và sửa đã nêu. Hồ sơ ghi nhận đây là xác nhận của người dùng, không phải một lượt quan sát CVAT mới của công cụ. Giữ phân công thành viên trong audit theo xác nhận đó; lượt kiểm bổ sung Codex-QC vẫn được ghi riêng.
+
+Đối chiếu dữ liệu số cho thấy r1 T/K1/K2 của mỗi phần giống r0, còn r2 K1 và K2 giống nhau. Không thay nhãn hoặc tạo chênh lệch để mô phỏng lượt kiểm: một lượt kiểm có thể không sửa. Tuy nhiên, audit r2 chứa tổng hợp 152 thay đổi ghi ở K2 trong khi K1 đã chứa bản sau sửa. Do đó audit này không đủ mô tả lỗi mà K2 thực sự thấy trước khi sửa; giữ nguyên lượt theo xác nhận, không chuyển các dòng sang K1 để tăng recall.
+
+Bản audit trước chuẩn hóa được giữ tại `qc-recheck/audit_original_r1.csv` và `audit_original_r2.csv`. Bản dùng công cụ chuẩn hóa round=1/2, lượt=2/3, tên theo schedule, nguồn pre-label=PL; hộp trùng đổi E3 thành E6. Cột cờ được tính lại theo đúng snapshot/frame/ID/mã lỗi, thay cho giá trị tổng hợp cũ. `ngoai_mau` nghĩa là ID không còn trong snapshot đầu vào lượt đó, không phải script bỏ sót lỗi.

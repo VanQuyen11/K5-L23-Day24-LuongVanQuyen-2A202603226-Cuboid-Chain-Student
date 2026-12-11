@@ -11,14 +11,16 @@ Trong bốn phần thì job 98 bị lỗi hổng đáy nhiều nhất, gần nh�
 - Xe con ở cụm `244966`, `244967`, `244968` (frame `s03f00`, `s03f01`, `s03f03`) đi cùng chiều với làn ngược chiều bên đó nhưng lại bị quay ngược đầu (`yaw` khoảng `+1,48`), nên mình xoay lại về `-1,56` cho khớp với `244977` ở frame sau.
 - Ngoài ra ở `s03f05` có hộp xe con `244975` và người đi bộ `244989` bị hổng khá nhiều (lần lượt ~0,96 m và ~0,66 m) cùng mấy hộp dùng kích thước mẫu `h = 1,26` m bị hụt nóc, mình đều hạ đáy và kéo lại chiều cao cho vừa cụm điểm LiDAR.
 
-| Frame | Trước sửa | Đã xóa | Đã chỉnh | Sau sửa |
+| Frame | r0 | Xóa | ID đổi từ r0 | Sau sửa |
 | --- | ---: | ---: | ---: | ---: |
-| s03f00 | 13 | 1 | 7 | 12 |
-| s03f01 | 12 | 1 | 8 | 11 |
-| s03f02 | 11 | 1 | 5 | 10 |
-| s03f03 | 12 | 0 | 9 | 12 |
-| s03f04 | 12 | 1 | 9 | 11 |
-| s03f05 | 15 | 0 | 9 | 15 |
-| Tổng | 75 | 4 | 47 | 71 |
+| s03f00 | 13 | 1 | 9 | 12 |
+| s03f01 | 12 | 1 | 9 | 11 |
+| s03f02 | 11 | 1 | 7 | 10 |
+| s03f03 | 12 | 0 | 10 | 12 |
+| s03f04 | 12 | 1 | 10 | 11 |
+| s03f05 | 15 | 0 | 10 | 15 |
+| Tổng | 75 | 4 | 55 | 71 |
 
-Sau khi sửa xong toàn bộ và đọc lại từ CVAT, job 98 còn 71 hộp (66 Car và 5 Pedestrian), không còn cảnh báo hổng đáy hay trùng hộp. Chỉ còn một người đi bộ ở `s03f05` (`244992`) đứng cách khoảng 38,2 m (gần ranh 40 m) là giữ nguyên để đối chiếu thêm.
+Bảng mới so trực tiếp r0 với r2 K2, tính mỗi ID thay đổi một lần qua cả hai đợt. Riêng đợt toàn bộ có 47 cập nhật; không trộn số này với tổng ID đổi từ r0.
+
+Kiểm tự động mới trên Data-VF dùng ngưỡng đáy 0,15 m: còn 3 cờ đáy và 1 cờ biên. Cần kiểm lại các cờ, không kết luận hết lỗi từ số cờ cũ ở ngưỡng 0,30 m. Công cụ chưa kiểm hướng xe. Các mô tả thao tác phía trên thuộc lịch sử được người dùng xác nhận, không phải kiểm trực quan mới trong lần rà soát hồ sơ.
