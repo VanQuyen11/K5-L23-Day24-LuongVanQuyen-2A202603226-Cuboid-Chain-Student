@@ -4,7 +4,7 @@ Ngày 11/12/2026, tôi kiểm lại nhãn của bốn job 96–99 trên CVAT. T�
 
 Trong mẫu có 7 hộp xác nhận lỗi chính, tương đương ít nhất 9,72% số hộp đã chọn. Mức này vượt ngưỡng 5%, đủ để kết luận **Rework**. 65 hộp còn lại chưa được chốt đầy đủ mọi tiêu chí; không tính chúng là hộp đạt. Đây là tỷ lệ trên mẫu được chọn có ưu tiên lớp và khoảng cách, không phải ước lượng accuracy của toàn bộ dữ liệu.
 
-Tổng cộng ghi nhận 12 hộp lỗi: 11 lỗi đáy E2 và một lỗi hướng E1. Nhật ký nằm trong [audit_recheck.csv](qc-recheck/audit_recheck.csv). Chưa sửa các hộp này trên CVAT trong lượt kiểm lại.
+Tổng cộng ghi nhận 12 hộp lỗi: 11 lỗi đáy E2 và một lỗi hướng E1. Nhật ký nằm trong [audit_recheck.csv](qc-recheck/audit_recheck.csv). Đã sửa 12 hộp này trên CVAT (job 97, 98) bằng PATCH chỉ các hộp lỗi; đọc lại xác nhận các hộp khác không đổi. Chi tiết trước/sau trong [repair_changes.csv](qc-recheck/repair_changes.csv), snapshot trong `snapshots/before_repair_20261211.json` và `snapshots/after_repair_20261211.json`. Hướng bus 244879 đặt tạm +π/2, cần xác minh lại tâm và chiều cao.
 
 | Phần | Lỗi đã xác nhận | Việc cần làm |
 | --- | --- | --- |
@@ -17,6 +17,6 @@ Ba hộp bus 244876–244878 có chênh đáy so với nền ước lượng l�
 
 Các cờ tự động là ứng viên kiểm, không phải số lỗi đã xác nhận. Ước lượng nền có thể bị ảnh hưởng bởi lề đường và địa hình; cần kiểm mặt cắt trước khi chỉnh z. Không tự dịch tất cả hộp theo một độ lệch chung.
 
-Để xét Release, cần sửa các lỗi đã xác nhận, chốt các hộp còn pending, quét lại vật bị bỏ sót và lưu snapshot sau sửa. Chưa có gold và danh sách frame bẫy của coach nên chưa có điểm đối chiếu gold. Các snapshot T/K1/K2 của những lượt trước cũng chưa được cung cấp; lượt kiểm này không thay thế lịch sử đó.
+Để xét Release, cần chốt các hộp còn pending, quét lại vật bị bỏ sót và lưu snapshot sau sửa. Chưa có gold và danh sách frame bẫy của coach nên chưa có điểm đối chiếu gold. Các snapshot T/K1/K2 của những lượt trước cũng chưa được cung cấp; lượt kiểm này không thay thế lịch sử đó.
 
 Người thực hiện lượt kiểm lại: Codex-QC, theo yêu cầu của nhóm.
