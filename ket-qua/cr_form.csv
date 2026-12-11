@@ -1,0 +1,5 @@
+de_xuat_id,rule_id,clip_frame,quy_tac_hien_tai,de_nghi,bang_chung,trang_thai,nguoi_duyet
+CR01,R_GROUND,s01f04;s02f01-03;s03f00-05;s04f05,Can day hop thu cong theo cam giac tren BEV,Kiem tra tu dong |bottom - ground| > 0.15 m va ha day theo mat duong LiDAR,84 co E2 tren 371 hop truoc sua,da_duyet,Nhom
+CR02,R_SIZE_HEIGHT,s01f00-05;s02f04;s03f00-05;s04f02-05,Giu chieu cao mac dinh cua pre-label (Car 1.26 m; Bus 2.70 m),Keo lai chieu cao theo diem LiDAR trong vung loi hop khi h < nguong lop,Phat hien nhieu hop h=1.26 m va h=2.70 m bi cut noc,da_duyet,Nhom
+CR03,R_DUPLICATE,s01f00;s01f04;s03f00-04;s04f03;s04f05,Giu cac hop model tao ra gan nhau,Xoa hop trung tren cung mot xe khi kiem tra camera va BEV xac nhan chi co mot vat,8 hop trung (244801;244815;244958-244961;245116;245104),da_duyet,Nhom
+CR04,R_YAW,s02f04-05;s03f00-03;s04f04,Chi kiem tra huong tung frame doc lap,Doi chieu huong giua cac frame lien tiep va camera chinh dien (cam09),6 hop nguoc dau 180 do (244879;244904;244966-244968;245111),da_duyet,Nhom

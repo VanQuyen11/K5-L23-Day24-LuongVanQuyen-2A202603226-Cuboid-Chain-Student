@@ -1,0 +1,153 @@
+round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu,co_bi_script_co
+r2,L1,s01f00,244803,Car,Quyen,Hoang,K2,E2,chinh,da_sua,pre_label,Can chinh hinh hoc hop,co
+r2,L1,s01f00,244801,Car,Quyen,Hoang,K2,E3,chinh,da_sua,pre_label,Xoa hop trung tren cung vat the,khong
+r2,L1,s01f00,244823,Bus,Quyen,Hoang,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=+0.32m, dh=+0.67m)",co
+r2,L1,s01f00,244817,Car,Quyen,Hoang,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=-0.91m, dh=+0.00m)",co
+r2,L1,s01f00,244813,Car,Quyen,Hoang,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=-0.24m, dh=+0.00m)",co
+r2,L1,s01f01,244808,Car,Quyen,Hoang,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=-0.85m, dh=+0.00m)",co
+r2,L1,s01f01,244833,Car,Quyen,Hoang,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=+0.00m, dh=+0.14m)",co
+r2,L1,s01f01,244827,Bus,Quyen,Hoang,K2,E2,chinh,da_sua,pre_label,Can chinh hinh hoc hop,co
+r2,L1,s01f01,244845,Car,Quyen,Hoang,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=+0.00m, dh=+0.14m)",co
+r2,L1,s01f01,244819,Car,Quyen,Hoang,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=-0.21m, dh=+0.00m)",co
+r2,L1,s01f01,244780,Car,Quyen,Hoang,K2,E2,chinh,da_sua,pre_label,Can chinh hinh hoc hop,co
+r2,L1,s01f02,244781,Car,Quyen,Hoang,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=+0.00m, dh=+0.07m)",co
+r2,L1,s01f02,244810,Car,Quyen,Hoang,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=-0.60m, dh=+0.00m)",co
+r2,L1,s01f02,244821,Car,Quyen,Hoang,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=-0.23m, dh=+0.00m)",co
+r2,L1,s01f02,244855,Car,Quyen,Hoang,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=-0.30m, dh=+0.00m)",co
+r2,L1,s01f03,244820,Car,Quyen,Hoang,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=-0.33m, dh=+0.00m)",co
+r2,L1,s01f03,244822,Bus,Quyen,Hoang,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=-0.70m, dh=+0.00m)",co
+r2,L1,s01f03,244824,Car,Quyen,Hoang,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=-0.18m, dh=+0.00m)",co
+r2,L1,s01f03,244856,Truck,Quyen,Hoang,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=-0.63m, dh=+0.00m)",co
+r2,L1,s01f03,244798,Car,Quyen,Hoang,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=-0.25m, dh=+0.00m)",co
+r2,L1,s01f03,244791,Car,Quyen,Hoang,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=+0.00m, dh=+0.16m)",co
+r2,L1,s01f04,244792,Car,Quyen,Hoang,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=-0.22m, dh=+0.06m)",co
+r2,L1,s01f04,244835,Truck,Quyen,Hoang,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=-0.69m, dh=+0.00m)",co
+r2,L1,s01f04,244806,Car,Quyen,Hoang,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=-0.15m, dh=+0.00m)",co
+r2,L1,s01f04,244815,Bus,Quyen,Hoang,K2,E3,chinh,da_sua,pre_label,Xoa hop trung tren cung vat the,khong
+r2,L1,s01f04,244825,Bus,Quyen,Hoang,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=-1.08m, dh=+0.00m)",co
+r2,L1,s01f05,244802,Car,Quyen,Hoang,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=+0.00m, dh=+0.07m)",co
+r2,L1,s01f05,244814,Car,Quyen,Hoang,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=-0.24m, dh=+0.00m)",co
+r2,L1,s01f05,244854,Truck,Quyen,Hoang,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=-0.72m, dh=+0.00m)",co
+r2,L1,s01f05,244816,Bus,Quyen,Hoang,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=+0.00m, dh=+0.59m)",co
+r2,L1,s01f05,244804,Car,Quyen,Hoang,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=-0.27m, dh=+0.04m)",co
+r2,L2,s02f00,244902,Car,Hoang,Linh,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=+0.00m, dh=+0.55m)",co
+r2,L2,s02f00,244898,Car,Hoang,Linh,K2,E2,chinh,da_sua,pre_label,Can chinh hinh hoc hop,co
+r2,L2,s02f00,244891,Car,Hoang,Linh,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=-0.20m, dh=+0.00m)",co
+r2,L2,s02f00,244888,Car,Hoang,Linh,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=-0.36m, dh=+0.00m)",co
+r2,L2,s02f02,244890,Car,Hoang,Linh,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=-0.39m, dh=+0.00m)",co
+r2,L2,s02f02,244899,Car,Hoang,Linh,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=-0.17m, dh=+0.72m)",co
+r2,L2,s02f02,244892,Car,Hoang,Linh,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=-0.22m, dh=+0.00m)",co
+r2,L2,s02f03,244893,Car,Hoang,Linh,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=-0.29m, dh=+0.00m)",co
+r2,L2,s02f03,244914,Car,Hoang,Linh,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=+0.00m, dh=+0.14m)",co
+r2,L2,s02f03,244916,Car,Hoang,Linh,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=-0.18m, dh=+0.00m)",co
+r2,L2,s02f03,244917,Car,Hoang,Linh,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=-0.26m, dh=+0.30m)",co
+r2,L2,s02f04,244882,Car,Hoang,Linh,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=-0.39m, dh=+0.00m)",co
+r2,L2,s02f04,244900,Car,Hoang,Linh,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=-0.29m, dh=+0.00m)",co
+r2,L2,s02f04,244904,Bus,Hoang,Linh,K2,E1,chinh,da_sua,pre_label,Dao huong yaw (-3.15 rad) theo camera/chuoi frame,khong
+r2,L2,s02f04,244910,Car,Hoang,Linh,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=-0.29m, dh=+0.00m)",co
+r2,L2,s02f04,244911,Car,Hoang,Linh,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=-0.20m, dh=+0.00m)",co
+r2,L2,s02f04,244915,Bus,Hoang,Linh,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=-0.20m, dh=+0.00m)",co
+r2,L2,s02f04,244895,Car,Hoang,Linh,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=-0.22m, dh=+0.00m)",co
+r2,L2,s02f05,244887,Car,Hoang,Linh,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=-0.33m, dh=+0.00m)",co
+r2,L2,s02f05,244901,Car,Hoang,Linh,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=-0.22m, dh=+0.00m)",co
+r2,L2,s02f05,244879,Bus,Hoang,Linh,K2,E1,chinh,da_sua,pre_label,Dao huong yaw (-3.14 rad) theo camera/chuoi frame,khong
+r2,L2,s02f05,244903,Car,Hoang,Linh,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=+0.00m, dh=+0.14m)",co
+r2,L2,s02f05,244906,Bus,Hoang,Linh,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=-0.00m, dh=+0.37m)",co
+r2,L3,s03f00,244962,Car,Linh,Tuan,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=-0.33m, dh=+0.00m)",co
+r2,L3,s03f00,244966,Car,Linh,Tuan,K2,E1,chinh,da_sua,pre_label,Dao huong yaw (-3.04 rad) theo camera/chuoi frame,khong
+r2,L3,s03f00,244933,Car,Linh,Tuan,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=-0.35m, dh=+0.00m)",co
+r2,L3,s03f00,244918,Car,Linh,Tuan,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=-0.48m, dh=+0.00m)",co
+r2,L3,s03f00,244948,Car,Linh,Tuan,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=+0.00m, dh=+0.08m)",co
+r2,L3,s03f00,244990,Car,Linh,Tuan,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=-0.33m, dh=+0.00m)",co
+r2,L3,s03f00,244953,Car,Linh,Tuan,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=-0.29m, dh=+0.00m)",co
+r2,L3,s03f00,244958,Car,Linh,Tuan,K2,E3,chinh,da_sua,pre_label,Xoa hop trung tren cung vat the,khong
+r2,L3,s03f01,244919,Car,Linh,Tuan,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=-0.47m, dh=+0.00m)",co
+r2,L3,s03f01,244959,Car,Linh,Tuan,K2,E3,chinh,da_sua,pre_label,Xoa hop trung tren cung vat the,khong
+r2,L3,s03f01,244954,Car,Linh,Tuan,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=-0.33m, dh=+0.00m)",co
+r2,L3,s03f01,244944,Car,Linh,Tuan,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=-0.74m, dh=+0.00m)",co
+r2,L3,s03f01,244949,Car,Linh,Tuan,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=+0.00m, dh=+0.08m)",co
+r2,L3,s03f01,244963,Car,Linh,Tuan,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=-0.33m, dh=+0.00m)",co
+r2,L3,s03f01,244967,Car,Linh,Tuan,K2,E1,chinh,da_sua,pre_label,Dao huong yaw (-3.04 rad) theo camera/chuoi frame,khong
+r2,L3,s03f01,244985,Car,Linh,Tuan,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=-0.26m, dh=+0.00m)",co
+r2,L3,s03f01,244934,Car,Linh,Tuan,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=-0.31m, dh=+0.00m)",co
+r2,L3,s03f02,244935,Car,Linh,Tuan,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=-0.28m, dh=+0.00m)",co
+r2,L3,s03f02,244964,Car,Linh,Tuan,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=-0.34m, dh=+0.00m)",co
+r2,L3,s03f02,244950,Car,Linh,Tuan,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=+0.00m, dh=+0.08m)",co
+r2,L3,s03f02,244960,Car,Linh,Tuan,K2,E3,chinh,da_sua,pre_label,Xoa hop trung tren cung vat the,khong
+r2,L3,s03f02,244955,Car,Linh,Tuan,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=-0.38m, dh=+0.00m)",co
+r2,L3,s03f02,244920,Car,Linh,Tuan,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=-0.47m, dh=+0.00m)",co
+r2,L3,s03f03,244921,Car,Linh,Tuan,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=-0.47m, dh=+0.00m)",co
+r2,L3,s03f03,244936,Car,Linh,Tuan,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=-0.27m, dh=+0.00m)",co
+r2,L3,s03f03,244946,Car,Linh,Tuan,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=-0.74m, dh=+0.00m)",co
+r2,L3,s03f03,244951,Car,Linh,Tuan,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=+0.00m, dh=+0.08m)",co
+r2,L3,s03f03,244956,Car,Linh,Tuan,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=-0.38m, dh=+0.00m)",co
+r2,L3,s03f03,244965,Car,Linh,Tuan,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=-0.34m, dh=+0.00m)",co
+r2,L3,s03f03,244968,Car,Linh,Tuan,K2,E1,chinh,da_sua,pre_label,Dao huong yaw (-3.04 rad) theo camera/chuoi frame,khong
+r2,L3,s03f03,244979,Car,Linh,Tuan,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=-0.23m, dh=+0.00m)",co
+r2,L3,s03f03,244986,Pedestrian,Linh,Tuan,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=-0.29m, dh=+0.00m)",co
+r2,L3,s03f04,244983,Pedestrian,Linh,Tuan,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=-0.25m, dh=+0.00m)",co
+r2,L3,s03f04,244952,Car,Linh,Tuan,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=+0.00m, dh=+0.08m)",co
+r2,L3,s03f04,244961,Car,Linh,Tuan,K2,E3,chinh,da_sua,pre_label,Xoa hop trung tren cung vat the,khong
+r2,L3,s03f04,244957,Car,Linh,Tuan,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=-0.36m, dh=+0.00m)",co
+r2,L3,s03f04,244947,Car,Linh,Tuan,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=-0.74m, dh=+0.00m)",co
+r2,L3,s03f04,244937,Car,Linh,Tuan,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=-0.27m, dh=+0.00m)",co
+r2,L3,s03f04,244922,Car,Linh,Tuan,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=-0.47m, dh=+0.00m)",co
+r2,L3,s03f04,244932,Car,Linh,Tuan,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=-0.39m, dh=+0.00m)",co
+r2,L3,s03f04,244977,Car,Linh,Tuan,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=-0.65m, dh=+0.00m)",co
+r2,L3,s03f04,244982,Car,Linh,Tuan,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=-0.17m, dh=+0.00m)",co
+r2,L3,s03f05,244973,Car,Linh,Tuan,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=-0.65m, dh=+0.00m)",co
+r2,L3,s03f05,244975,Car,Linh,Tuan,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=-0.56m, dh=+0.84m)",co
+r2,L3,s03f05,244970,Car,Linh,Tuan,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=-0.53m, dh=+0.00m)",co
+r2,L3,s03f05,244981,Car,Linh,Tuan,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=-0.17m, dh=+0.00m)",co
+r2,L3,s03f05,244984,Car,Linh,Tuan,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=-0.68m, dh=+0.00m)",co
+r2,L3,s03f05,244988,Car,Linh,Tuan,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=-0.19m, dh=+0.00m)",co
+r2,L3,s03f05,244989,Pedestrian,Linh,Tuan,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=-0.68m, dh=+0.00m)",co
+r2,L3,s03f05,244991,Pedestrian,Linh,Tuan,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=-0.30m, dh=+0.00m)",co
+r2,L3,s03f05,244992,Pedestrian,Linh,Tuan,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=-0.44m, dh=+0.00m)",co
+r2,L4,s04f00,245079,Car,Tuan,Quyen,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=+0.00m, dh=+0.21m)",co
+r2,L4,s04f00,245031,Car,Tuan,Quyen,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=-0.37m, dh=+0.22m)",co
+r2,L4,s04f00,245099,Pedestrian,Tuan,Quyen,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=-0.19m, dh=+0.00m)",co
+r2,L4,s04f00,245027,Car,Tuan,Quyen,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=-0.48m, dh=+0.47m)",co
+r2,L4,s04f00,245067,Car,Tuan,Quyen,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=-0.22m, dh=+0.00m)",co
+r2,L4,s04f00,245118,Car,Tuan,Quyen,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=-0.26m, dh=+0.00m)",co
+r2,L4,s04f00,245071,Car,Tuan,Quyen,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=+0.00m, dh=+0.26m)",co
+r2,L4,s04f01,245080,Car,Tuan,Quyen,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=-0.19m, dh=+0.00m)",co
+r2,L4,s04f01,245073,Car,Tuan,Quyen,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=+0.00m, dh=+0.14m)",co
+r2,L4,s04f01,245113,Car,Tuan,Quyen,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=-0.28m, dh=+0.00m)",co
+r2,L4,s04f01,245102,Car,Tuan,Quyen,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=-0.30m, dh=+0.00m)",co
+r2,L4,s04f01,245028,Car,Tuan,Quyen,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=+0.00m, dh=+0.18m)",co
+r2,L4,s04f01,245035,Car,Tuan,Quyen,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=+0.00m, dh=+0.18m)",co
+r2,L4,s04f01,245037,Car,Tuan,Quyen,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=-0.26m, dh=+0.00m)",co
+r2,L4,s04f01,245085,Car,Tuan,Quyen,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=-0.32m, dh=+0.00m)",co
+r2,L4,s04f01,245051,Car,Tuan,Quyen,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=-0.31m, dh=+0.00m)",co
+r2,L4,s04f01,245082,Car,Tuan,Quyen,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=-0.38m, dh=+0.00m)",co
+r2,L4,s04f02,245036,Car,Tuan,Quyen,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=-0.16m, dh=+0.08m)",co
+r2,L4,s04f02,245038,Car,Tuan,Quyen,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=-0.20m, dh=+0.00m)",co
+r2,L4,s04f02,245039,Car,Tuan,Quyen,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=-0.19m, dh=+0.00m)",co
+r2,L4,s04f02,245084,Pedestrian,Tuan,Quyen,K2,E2,chinh,da_sua,pre_label,Can chinh hinh hoc hop,co
+r2,L4,s04f02,245088,Car,Tuan,Quyen,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=-0.46m, dh=+0.00m)",co
+r2,L4,s04f02,245110,Car,Tuan,Quyen,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=-0.66m, dh=+0.00m)",co
+r2,L4,s04f02,245087,Car,Tuan,Quyen,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=-0.24m, dh=+0.00m)",co
+r2,L4,s04f02,245032,Car,Tuan,Quyen,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=+0.00m, dh=+0.17m)",co
+r2,L4,s04f03,245040,Car,Tuan,Quyen,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=-0.22m, dh=+0.00m)",co
+r2,L4,s04f03,245042,Car,Tuan,Quyen,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=-0.18m, dh=+0.00m)",co
+r2,L4,s04f03,245046,Car,Tuan,Quyen,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=-0.18m, dh=+0.00m)",co
+r2,L4,s04f03,245052,Car,Tuan,Quyen,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=-0.23m, dh=+0.00m)",co
+r2,L4,s04f03,245070,Car,Tuan,Quyen,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=-0.26m, dh=+0.00m)",co
+r2,L4,s04f03,245072,Car,Tuan,Quyen,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=+0.41m, dh=+0.84m)",co
+r2,L4,s04f03,245074,Car,Tuan,Quyen,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=-0.22m, dh=+0.14m)",co
+r2,L4,s04f03,245086,Car,Tuan,Quyen,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=-0.31m, dh=+0.00m)",co
+r2,L4,s04f03,245098,Car,Tuan,Quyen,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=-0.60m, dh=+0.00m)",co
+r2,L4,s04f03,245116,Car,Tuan,Quyen,K2,E3,chinh,da_sua,pre_label,Xoa hop trung tren cung vat the,khong
+r2,L4,s04f04,245103,Pedestrian,Tuan,Quyen,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=-0.19m, dh=+0.00m)",co
+r2,L4,s04f04,245093,Car,Tuan,Quyen,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=-0.24m, dh=+0.00m)",co
+r2,L4,s04f04,245108,Pedestrian,Tuan,Quyen,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=-0.23m, dh=+0.00m)",co
+r2,L4,s04f04,245111,Car,Tuan,Quyen,K2,E1,chinh,da_sua,pre_label,Dao huong yaw (+3.14 rad) theo camera/chuoi frame,khong
+r2,L4,s04f04,245096,Car,Tuan,Quyen,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=+0.00m, dh=+0.11m)",co
+r2,L4,s04f04,245075,Car,Tuan,Quyen,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=-0.38m, dh=+0.00m)",co
+r2,L4,s04f05,245097,Car,Tuan,Quyen,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=+0.00m, dh=+0.55m)",co
+r2,L4,s04f05,245104,Car,Tuan,Quyen,K2,E3,chinh,da_sua,pre_label,Xoa hop trung tren cung vat the,khong
+r2,L4,s04f05,245022,Car,Tuan,Quyen,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=-0.83m, dh=+0.00m)",co
+r2,L4,s04f05,245109,Pedestrian,Tuan,Quyen,K2,E2,chinh,da_sua,pre_label,Can chinh hinh hoc hop,co
+r2,L4,s04f05,245114,Car,Tuan,Quyen,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=-0.52m, dh=+0.00m)",co
+r2,L4,s04f05,245083,Car,Tuan,Quyen,K2,E2,chinh,da_sua,pre_label,"Chinh day/chieu cao (dz=+0.00m, dh=+0.32m)",co
