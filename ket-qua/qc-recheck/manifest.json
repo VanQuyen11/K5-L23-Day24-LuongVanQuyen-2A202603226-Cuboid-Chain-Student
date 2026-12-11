@@ -1,0 +1,270 @@
+{
+  "source": {
+    "current": "E:\\VIN\\Labs\\D24\\qc-recheck-20261211\\current.json",
+    "baseline_dir": "E:\\VIN\\Labs\\D24\\detection-run-20261210\\cvat-readback",
+    "hash_fields": [
+      "frame",
+      "id",
+      "class",
+      "x",
+      "y",
+      "z",
+      "l",
+      "w",
+      "h",
+      "yaw",
+      "occluded"
+    ],
+    "note": "content hash excludes source, score, rotation, attributes, elements, z_order and group"
+  },
+  "jobs": {
+    "L1": {
+      "job_id": 96,
+      "task_id": 82,
+      "current": {
+        "path": "ket-qua/snapshots/current_L1.csv",
+        "sha256": "715690730876c917f32cc113906dd5a14488afb184df3772c7f0e22b24c5ae3e",
+        "cuboids": 108,
+        "frames": 6
+      },
+      "baseline": {
+        "path": "ket-qua/snapshots/r0_L1.csv",
+        "sha256": "715690730876c917f32cc113906dd5a14488afb184df3772c7f0e22b24c5ae3e",
+        "cuboids": 108,
+        "frames": 6
+      },
+      "delta": {
+        "baseline_cuboids": 108,
+        "current_cuboids": 108,
+        "matched": 108,
+        "only_baseline": 0,
+        "only_current": 0,
+        "class_changes": 0,
+        "occluded_changes": 0,
+        "numeric": {
+          "x": {
+            "count": 108,
+            "mean_abs": 0.0,
+            "max_abs": 0.0
+          },
+          "y": {
+            "count": 108,
+            "mean_abs": 0.0,
+            "max_abs": 0.0
+          },
+          "z": {
+            "count": 108,
+            "mean_abs": 0.0,
+            "max_abs": 0.0
+          },
+          "l": {
+            "count": 108,
+            "mean_abs": 0.0,
+            "max_abs": 0.0
+          },
+          "w": {
+            "count": 108,
+            "mean_abs": 0.0,
+            "max_abs": 0.0
+          },
+          "h": {
+            "count": 108,
+            "mean_abs": 0.0,
+            "max_abs": 0.0
+          },
+          "yaw": {
+            "count": 108,
+            "mean_abs": 0.0,
+            "max_abs": 0.0
+          }
+        }
+      }
+    },
+    "L2": {
+      "job_id": 97,
+      "task_id": 83,
+      "current": {
+        "path": "ket-qua/snapshots/current_L2.csv",
+        "sha256": "b33f2b85d6a8a1523853f0ce2b4feff49ddf4d5c40a5296c45f03de9b6fd5ed1",
+        "cuboids": 61,
+        "frames": 6
+      },
+      "baseline": {
+        "path": "ket-qua/snapshots/r0_L2.csv",
+        "sha256": "b33f2b85d6a8a1523853f0ce2b4feff49ddf4d5c40a5296c45f03de9b6fd5ed1",
+        "cuboids": 61,
+        "frames": 6
+      },
+      "delta": {
+        "baseline_cuboids": 61,
+        "current_cuboids": 61,
+        "matched": 61,
+        "only_baseline": 0,
+        "only_current": 0,
+        "class_changes": 0,
+        "occluded_changes": 0,
+        "numeric": {
+          "x": {
+            "count": 61,
+            "mean_abs": 0.0,
+            "max_abs": 0.0
+          },
+          "y": {
+            "count": 61,
+            "mean_abs": 0.0,
+            "max_abs": 0.0
+          },
+          "z": {
+            "count": 61,
+            "mean_abs": 0.0,
+            "max_abs": 0.0
+          },
+          "l": {
+            "count": 61,
+            "mean_abs": 0.0,
+            "max_abs": 0.0
+          },
+          "w": {
+            "count": 61,
+            "mean_abs": 0.0,
+            "max_abs": 0.0
+          },
+          "h": {
+            "count": 61,
+            "mean_abs": 0.0,
+            "max_abs": 0.0
+          },
+          "yaw": {
+            "count": 61,
+            "mean_abs": 0.0,
+            "max_abs": 0.0
+          }
+        }
+      }
+    },
+    "L3": {
+      "job_id": 98,
+      "task_id": 84,
+      "current": {
+        "path": "ket-qua/snapshots/current_L3.csv",
+        "sha256": "e0b2de07152826a57125598a4c3dc5e436296a682dd4a016d2e5916a284788aa",
+        "cuboids": 75,
+        "frames": 6
+      },
+      "baseline": {
+        "path": "ket-qua/snapshots/r0_L3.csv",
+        "sha256": "e0b2de07152826a57125598a4c3dc5e436296a682dd4a016d2e5916a284788aa",
+        "cuboids": 75,
+        "frames": 6
+      },
+      "delta": {
+        "baseline_cuboids": 75,
+        "current_cuboids": 75,
+        "matched": 75,
+        "only_baseline": 0,
+        "only_current": 0,
+        "class_changes": 0,
+        "occluded_changes": 0,
+        "numeric": {
+          "x": {
+            "count": 75,
+            "mean_abs": 0.0,
+            "max_abs": 0.0
+          },
+          "y": {
+            "count": 75,
+            "mean_abs": 0.0,
+            "max_abs": 0.0
+          },
+          "z": {
+            "count": 75,
+            "mean_abs": 0.0,
+            "max_abs": 0.0
+          },
+          "l": {
+            "count": 75,
+            "mean_abs": 0.0,
+            "max_abs": 0.0
+          },
+          "w": {
+            "count": 75,
+            "mean_abs": 0.0,
+            "max_abs": 0.0
+          },
+          "h": {
+            "count": 75,
+            "mean_abs": 0.0,
+            "max_abs": 0.0
+          },
+          "yaw": {
+            "count": 75,
+            "mean_abs": 0.0,
+            "max_abs": 0.0
+          }
+        }
+      }
+    },
+    "L4": {
+      "job_id": 99,
+      "task_id": 85,
+      "current": {
+        "path": "ket-qua/snapshots/current_L4.csv",
+        "sha256": "b8ea2161501625abcb7e853575ed028734f3d29a77043b753e874d42ec66e23a",
+        "cuboids": 127,
+        "frames": 6
+      },
+      "baseline": {
+        "path": "ket-qua/snapshots/r0_L4.csv",
+        "sha256": "b8ea2161501625abcb7e853575ed028734f3d29a77043b753e874d42ec66e23a",
+        "cuboids": 127,
+        "frames": 6
+      },
+      "delta": {
+        "baseline_cuboids": 127,
+        "current_cuboids": 127,
+        "matched": 127,
+        "only_baseline": 0,
+        "only_current": 0,
+        "class_changes": 0,
+        "occluded_changes": 0,
+        "numeric": {
+          "x": {
+            "count": 127,
+            "mean_abs": 0.0,
+            "max_abs": 0.0
+          },
+          "y": {
+            "count": 127,
+            "mean_abs": 0.0,
+            "max_abs": 0.0
+          },
+          "z": {
+            "count": 127,
+            "mean_abs": 0.0,
+            "max_abs": 0.0
+          },
+          "l": {
+            "count": 127,
+            "mean_abs": 0.0,
+            "max_abs": 0.0
+          },
+          "w": {
+            "count": 127,
+            "mean_abs": 0.0,
+            "max_abs": 0.0
+          },
+          "h": {
+            "count": 127,
+            "mean_abs": 0.0,
+            "max_abs": 0.0
+          },
+          "yaw": {
+            "count": 127,
+            "mean_abs": 0.0,
+            "max_abs": 0.0
+          }
+        }
+      }
+    }
+  }
+}

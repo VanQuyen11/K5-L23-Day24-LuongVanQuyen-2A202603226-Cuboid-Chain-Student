@@ -1,0 +1,18 @@
+frame,box_id,ma_loi,luat,evidence
+s02f00,244891,E2,R_GROUND,candidate bottom=0.080 ground=-0.291 delta=0.372 tol=0.300
+s02f00,244902,E2,R_GROUND,candidate bottom=-0.276 ground=-0.636 delta=0.360 tol=0.300
+s02f01,244876,E2,R_GROUND,candidate bottom=-0.953 ground=-1.834 delta=0.881 tol=0.300
+s02f02,244877,E2,R_GROUND,candidate bottom=-0.599 ground=-1.815 delta=1.216 tol=0.300
+s02f02,244892,E2,R_GROUND,candidate bottom=-0.525 ground=-0.869 delta=0.344 tol=0.300
+s02f02,244899,E2,R_GROUND,candidate bottom=-1.389 ground=-1.945 delta=0.556 tol=0.300
+s02f03,244878,E2,R_GROUND,candidate bottom=-0.808 ground=-1.778 delta=0.970 tol=0.300
+s02f03,244893,E2,R_GROUND,candidate bottom=-1.072 ground=-1.479 delta=0.407 tol=0.300
+s02f03,244914,UNCERTAIN_SCOPE,R_BOUNDARY,candidate range=49.28 limit=50.0 margin=2.0 group=Vehicle
+s02f03,244917,E2,R_GROUND,candidate bottom=0.246 ground=-0.396 delta=0.642 tol=0.300
+s02f04,244882,E2,R_GROUND,candidate bottom=-1.392 ground=-1.786 delta=0.394 tol=0.300
+s02f04,244910,E2,R_GROUND,candidate bottom=-2.854 ground=-3.191 delta=0.337 tol=0.300
+s02f04,244910,UNCERTAIN_SCOPE,R_BOUNDARY,candidate range=48.81 limit=50.0 margin=2.0 group=Vehicle
+s02f04,244915,E2,R_GROUND,candidate bottom=-2.189 ground=-2.543 delta=0.354 tol=0.300
+s02f04,244915,UNCERTAIN_SCOPE,R_BOUNDARY,candidate range=49.53 limit=50.0 margin=2.0 group=Vehicle
+s02f05,244887,E2,R_GROUND,candidate bottom=-1.659 ground=-2.065 delta=0.406 tol=0.300
+s02f05,244901,UNCERTAIN_SCOPE,R_BOUNDARY,candidate range=48.61 limit=50.0 margin=2.0 group=Vehicle

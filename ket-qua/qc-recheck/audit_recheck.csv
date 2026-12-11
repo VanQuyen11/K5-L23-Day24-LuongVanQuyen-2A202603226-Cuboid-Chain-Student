@@ -1,0 +1,13 @@
+lat,frame,box_id,class,ma_loi,muc,da_sua,nguoi_kiem,delta_ground_m,points,ghi_chu
+L2,s02f01,244876,Bus,E2,chinh,khong,Codex-QC,0.8811684250831604,10578,"Camera: day hop nam cao tren than xe, khong cham mat duong."
+L2,s02f02,244877,Bus,E2,chinh,khong,Codex-QC,1.2160041332244873,10286,"Camera: day hop nam cao tren than xe, khong cham mat duong."
+L2,s02f03,244878,Bus,E2,chinh,khong,Codex-QC,0.969918966293335,8750,"Camera: day hop nam cao tren than xe, khong cham mat duong."
+L3,s03f00,244923,Car,E2,chinh,khong,Codex-QC,0.8669289350509644,1642,"Camera: day hop nam cao tren than xe, khong cham mat duong."
+L3,s03f01,244924,Car,E2,chinh,khong,Codex-QC,0.8596234917640686,1658,"Camera: day hop nam cao tren than xe, khong cham mat duong."
+L3,s03f02,244925,Car,E2,chinh,khong,Codex-QC,0.8611105680465698,1661,"Camera: day hop nam cao tren than xe, khong cham mat duong."
+L3,s03f03,244926,Car,E2,chinh,khong,Codex-QC,0.8613094091415405,1662,"Camera: day hop nam cao tren than xe, khong cham mat duong."
+L3,s03f04,244927,Car,E2,chinh,khong,Codex-QC,0.8602494597434998,1650,"Camera: day hop nam cao tren than xe, khong cham mat duong."
+L3,s03f05,244969,Car,E2,chinh,khong,Codex-QC,0.9094240069389343,1486,"Camera: day hop nam cao tren than xe, khong cham mat duong."
+L3,s03f00,244943,Car,E2,chinh,khong,Codex-QC,0.7085342407226562,645,"Camera: day hop nam cao tren than xe, khong cham mat duong."
+L3,s03f02,244945,Car,E2,chinh,khong,Codex-QC,0.7229301929473877,630,"Camera: day hop nam cao tren than xe, khong cham mat duong."
+L2,s02f05,244879,Bus,E1,chinh,khong,Codex-QC,0.05124008655548096,943,"Camera 09 va BEV: hop nam ngang than bus, can can lai truc doc va dau xe."
